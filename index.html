@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#211E20">
+  <meta name="description" content="NADA — a personal art gallery.">
+  <title>NADA — Art Gallery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&family=Cairo:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grain"></div>
+
+  <section class="intro" id="intro" aria-label="Welcome">
+    <div class="intro-glow"></div>
+    <p class="intro-kicker reveal">A PERSONAL ART COLLECTION</p>
+    <h1 class="intro-title"><span>N</span><span>A</span><span>D</span><span>A</span><i>.</i></h1>
+    <div class="intro-art reveal">
+      <img src="images/art-01.jpg" alt="A portrait drawing from Nada's collection">
+    </div>
+    <p class="intro-sub reveal">A little world made by her hands.</p>
+    <p class="intro-ar reveal" dir="rtl">عالم صغير من إبداع إيديها</p>
+    <div class="intro-progress"><span></span></div>
+  </section>
+
+  <div class="site-shell" id="siteShell" aria-hidden="true">
+    <header class="topbar">
+      <a class="brand" href="#home" data-page="home">NADA<span>.</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#home" data-page="home" class="nav-link active">Home <b>/</b> الرئيسية</a>
+        <a href="#gallery" data-page="gallery" class="nav-link">Gallery <b>/</b> المعرض</a>
+      </nav>
+      <span class="edition">ART COLLECTION · 07</span>
+    </header>
+
+    <main>
+      <section class="page home-page active-page" id="homePage">
+        <div class="home-copy">
+          <p class="eyebrow">WELCOME TO HER WORLD</p>
+          <h2>Art is a way<br>of <em>feeling.</em></h2>
+          <p class="home-ar" dir="rtl">كل رسمة ليها حكاية، وكل تفصيلة طالعة من الخيال.</p>
+          <p class="home-desc">A collection of sketches, characters and imagination — gathered in one little space.</p>
+          <button class="text-link" data-page="gallery" type="button">Explore the gallery <span>↗</span></button>
+        </div>
+        <div class="home-art-wrap">
+          <div class="home-art-frame">
+            <img src="images/art-01.jpg" alt="Featured portrait drawing">
+          </div>
+          <span class="frame-note">01 — SELECTED ARTWORK</span>
+          <span class="decor-star">✳</span>
+        </div>
+        <div class="home-bottom"><span>MADE WITH IMAGINATION</span><span>SCROLL LESS · FEEL MORE</span></div>
+      </section>
+
+      <section class="page gallery-page" id="galleryPage">
+        <div class="gallery-heading">
+          <div>
+            <p class="eyebrow">THE COLLECTION · 07 WORKS</p>
+            <h2>The <em>Gallery.</em></h2>
+          </div>
+          <p dir="rtl" class="gallery-ar">رسومات ندى، زي ما هي وبكل تفاصيلها.</p>
+        </div>
+
+        <div class="gallery-stage" id="galleryStage">
+          <button class="round-arrow prev" id="prevBtn" aria-label="Previous artwork" type="button">←</button>
+          <div class="art-track-window">
+            <div class="art-track" id="artTrack">
+              <button class="art-card" data-index="0" type="button"><span class="art-number">01 / 07</span><img src="images/art-01.jpg" alt="Artwork 1"><span class="view-label">VIEW ARTWORK ↗</span></button>
+              <button class="art-card" data-index="1" type="button"><span class="art-number">02 / 07</span><img src="images/art-02.jpg" alt="Artwork 2"><span class="view-label">VIEW ARTWORK ↗</span></button>
+              <button class="art-card" data-index="2" type="button"><span class="art-number">03 / 07</span><img src="images/art-03.jpg" alt="Artwork 3"><span class="view-label">VIEW ARTWORK ↗</span></button>
+              <button class="art-card" data-index="3" type="button"><span class="art-number">04 / 07</span><img src="images/art-04.jpg" alt="Artwork 4"><span class="view-label">VIEW ARTWORK ↗</span></button>
+              <button class="art-card" data-index="4" type="button"><span class="art-number">05 / 07</span><img src="images/art-05.jpg" alt="Artwork 5"><span class="view-label">VIEW ARTWORK ↗</span></button>
+              <button class="art-card" data-index="5" type="button"><span class="art-number">06 / 07</span><img src="images/art-06.jpg" alt="Artwork 6"><span class="view-label">VIEW ARTWORK ↗</span></button>
+              <button class="art-card" data-index="6" type="button"><span class="art-number">07 / 07</span><img src="images/art-07.jpg" alt="Artwork 7"><span class="view-label">VIEW ARTWORK ↗</span></button>
+            </div>
+          </div>
+          <button class="round-arrow next" id="nextBtn" aria-label="Next artwork" type="button">→</button>
+        </div>
+        <div class="gallery-controls">
+          <div class="dots" id="dots" aria-label="Choose artwork">
+            <button class="dot current" data-index="0" aria-label="Artwork 1"></button>
+            <button class="dot" data-index="1" aria-label="Artwork 2"></button>
+            <button class="dot" data-index="2" aria-label="Artwork 3"></button>
+            <button class="dot" data-index="3" aria-label="Artwork 4"></button>
+            <button class="dot" data-index="4" aria-label="Artwork 5"></button>
+            <button class="dot" data-index="5" aria-label="Artwork 6"></button>
+            <button class="dot" data-index="6" aria-label="Artwork 7"></button>
+          </div>
+          <p><span id="currentCount">01</span> <i>/</i> 07 <small>DRAG OR SWIPE TO EXPLORE</small></p>
+        </div>
+      </section>
+    </main>
+
+    <footer><span>NADA © 2026</span><span>ART · IMAGINATION · EXPRESSION</span><span dir="rtl">معرض ندى الفني</span></footer>
+  </div>
+
+  <section class="viewer" id="viewer" aria-hidden="true">
+    <button class="viewer-close" id="closeViewer" type="button" aria-label="Close artwork">× <span>BACK / رجوع</span></button>
+    <button class="viewer-arrow viewer-prev" id="viewerPrev" type="button" aria-label="Previous artwork">←</button>
+    <div class="viewer-content">
+      <span class="viewer-index" id="viewerIndex">01 / 07</span>
+      <img id="viewerImage" src="images/art-01.jpg" alt="Selected artwork">
+      <p>AN ORIGINAL PIECE FROM NADA'S COLLECTION</p>
+    </div>
+    <button class="viewer-arrow viewer-next" id="viewerNext" type="button" aria-label="Next artwork">→</button>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
